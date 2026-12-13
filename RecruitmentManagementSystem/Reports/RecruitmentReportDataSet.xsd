@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="RecruitmentReportDataSet"
+           targetNamespace="http://tempuri.org/RecruitmentReportDataSet.xsd"
+           elementFormDefault="qualified"
+           xmlns="http://tempuri.org/RecruitmentReportDataSet.xsd"
+           xmlns:mstns="http://tempuri.org/RecruitmentReportDataSet.xsd"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="RecruitmentReportDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="VacancySummary">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VacancyCode" type="xs:string" minOccurs="0" />
+              <xs:element name="JobTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+              <xs:element name="Location" type="xs:string" minOccurs="0" />
+              <xs:element name="OpeningsCount" type="xs:int" minOccurs="0" />
+              <xs:element name="FilledCount" type="xs:int" minOccurs="0" />
+              <xs:element name="TotalApplicants" type="xs:int" minOccurs="0" />
+              <xs:element name="Status" type="xs:string" minOccurs="0" />
+              <xs:element name="PostedDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ApplicantPipeline">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ApplicationCode" type="xs:string" minOccurs="0" />
+              <xs:element name="ApplicantName" type="xs:string" minOccurs="0" />
+              <xs:element name="Email" type="xs:string" minOccurs="0" />
+              <xs:element name="JobTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+              <xs:element name="CurrentStage" type="xs:string" minOccurs="0" />
+              <xs:element name="OverallStatus" type="xs:string" minOccurs="0" />
+              <xs:element name="ExpectedSalary" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AppliedDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="InterviewEvaluations">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ApplicationCode" type="xs:string" minOccurs="0" />
+              <xs:element name="ApplicantName" type="xs:string" minOccurs="0" />
+              <xs:element name="JobTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="TechnicalRating" type="xs:int" minOccurs="0" />
+              <xs:element name="CommunicationRating" type="xs:int" minOccurs="0" />
+              <xs:element name="CultureFitRating" type="xs:int" minOccurs="0" />
+              <xs:element name="ProblemSolvingRating" type="xs:int" minOccurs="0" />
+              <xs:element name="CompositeScore" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Recommendation" type="xs:string" minOccurs="0" />
+              <xs:element name="EvaluatedDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="RecruitmentTraceability">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="HistoryId" type="xs:int" minOccurs="0" />
+              <xs:element name="VacancyCode" type="xs:string" minOccurs="0" />
+              <xs:element name="JobTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="ApplicantName" type="xs:string" minOccurs="0" />
+              <xs:element name="ActionType" type="xs:string" minOccurs="0" />
+              <xs:element name="FromStage" type="xs:string" minOccurs="0" />
+              <xs:element name="ToStage" type="xs:string" minOccurs="0" />
+              <xs:element name="OfferedSalary" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PerformedBy" type="xs:string" minOccurs="0" />
+              <xs:element name="PerformedAt" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Notes" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
